@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "title": { "en": "Partner plugins" },
+  "description": { "en": "Plugins of partners of Dentsply Sirona for DS Connectors (a proof of concept, with a fake connector)." },
+  "metadata": {
+    "categories": { "development": { "title": { "en": "Development" } } },
+    "labels": { "fake": { "title": { "en": "Fake, for development" } } }
+  },
+  "plugins": [
+    {
+      "id": "ds-fake-partner",
+      "title": { "en": "Partner fake connectors" },
+      "description": { "en": "Plays the Sidexis Uploader, to develop DS Core without a device." },
+      "author": "A partner",
+      "metadata": { "category": "development", "labels": ["fake"], "keywords": ["fake", "sidexis"] },
+      "connectors": [
+        { "type": "fake-sidexis", "name": { "en": "Sidexis Uploader (fake)" }, "description": { "en": "Plays the Sidexis Uploader, which uploads patients and images." } }
+      ],
+      "release": { "github": "ds-majikxu/ds-fake-connector-release", "tag-prefix": "ds-fake-partner-v" }
+    }
+  ]
+}
